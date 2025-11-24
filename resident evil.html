@@ -1,0 +1,400 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diversion</title>
+    <link rel="stylesheet" href="./sesaw.css">
+    <style>
+.box h1{
+    color: rgb(134, 7, 7);
+    text-align: center;
+    font-size: 70px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.pox{
+    color: rgb(235, 72, 8);
+    font-size: 20px;
+}
+
+.box{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.ops li{
+  
+   text-align: center;
+   border: 1px solid rgb(1, 3, 129);   /* thin border */
+   padding: 15px;               /* space inside the card */
+   margin: 25px auto;           /* space between cards */
+   width: 35%;                  /* makes the card centered and neat */
+   background: #111;            /* dark card background */
+   border-radius: 8px;          /* smooth corners */
+   list-style: none;            /* remove the numbering circle */
+   transition: 0.3s ease-in-out;
+}
+
+.ops li:hover{
+    border-color: red;
+    box-shadow: 0 0 15px red;
+}
+
+.ops img{
+    height: 300px;
+    width: 300px;
+    object-fit: contain;
+    display: block;
+    margin: 10px auto;           /* center the image */
+    width: 280px;                /* adjust size */
+    border-radius: 5px;          /* small round corners */
+    transition: 0.3s ease-in-out;
+}
+
+.ops img:hover{
+    transform: scale(1.05);
+}
+
+
+.op-name{
+
+    color: #ff2b2b;
+
+}
+
+.ops p{
+    color: #bbbbbb;
+}
+
+
+body{
+    background: #0a0a0a;  
+    background-image: linear-gradient(#111 1px, transparent 1px),
+                      linear-gradient(90deg, #111 1px, transparent 1px);
+    background-siz
+}
+
+
+
+.fall h2.htwo{
+    color: rgb(170, 26, 0);
+    text-align: center;
+    font-size: 30px;
+}
+
+
+.fall p{
+    text-align: center;
+    color: wheat;
+    font-size: 15px;
+}
+
+
+.virus-name{
+    color: rgb(179, 0, 0);
+    text-align: center;
+    font-size: 30px;
+}
+
+.virus-name+p{
+    text-align: center;
+    color: wheat;
+    font-size: 15px;
+}
+
+
+.pox{
+    text-align: center;
+}
+
+.bio-weapons p{ 
+    color: antiquewhite;
+    text-align: center;
+   
+}
+
+.bio-weapons img{
+    height: 400px;
+    width: 400px;
+    object-fit: contain;
+    display: block;
+    margin: 10px auto;
+}
+
+
+.bow-card{
+
+    text-align: center;
+    border: 1px solid rgb(1, 3, 129);   /* thin border */
+    padding: 15px;               /* space inside the card */
+    margin: 25px auto;           /* space between cards */
+    width: 35%;                  /* makes the card centered and neat */
+    background: #111;            /* dark card background */
+    border-radius: 8px;  
+transition: 0.3s;
+box-shadow: 0 0 10px rgba(255,0,0,0.2);
+}
+
+.bow-card:hover{
+    border-color: #ff1a1a;
+    box-shadow: 0 0 15px rgba(255,0,0,0.5);
+    transform: translateY(-3px);
+}
+
+.bow-card .x{
+    font-size: 22px;
+    color: #ff4d4d;
+    margin-bottom: 10px;
+    text-shadow: 0 0 8px rgba(255,0,0,0.4);
+}
+
+
+.bow-card img {
+ 
+    border-radius: 5px;
+
+    transition: 0.3s;
+    display: block;
+}
+
+/* Image zoom on hover */
+.bow-card img:hover {
+    transform: scale(1.05);
+}
+
+/* Description text */
+.bow-card p {
+    color: #dcdcdc;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+
+
+
+.umb {
+    color: rgb(196, 7, 0);
+    text-align: center;
+}
+
+.umb-1 {
+    color: wheat;
+    text-align: center;
+}
+
+.bad .pic {
+    height: 300px;
+    width: 300px;
+    object-fit: cover;
+    margin: 10px auto;
+    display: block;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+/* Main card style */
+.bad-card {
+    text-align: center;
+    border: 2px solid rgba(255,0,0,0.4);
+    padding: 15px;
+    width: 40%;
+    background: #111;
+    border-radius: 8px;
+    transition: 0.3s ease-in-out;
+    box-shadow: 0 0 10px rgba(255,0,0,0.5);
+    margin: 25px auto;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* Hover effect */
+.bad-card:hover {
+    border-color: red;
+    box-shadow: 0 0 15px rgba(255,0,0,0.8);
+    transform: translateY(-3px);
+}
+
+/* Villain names */
+.villians {
+    color: rgb(168, 46, 16);
+    font-size: 26px;
+    margin-bottom: 10px;
+    text-shadow: 0 0 8px rgba(255,0,0,0.4);
+}
+
+/* Paragraph style */
+.villone {
+    color: rgb(209, 183, 183);
+    font-size: 16px;
+}
+
+/* IMAGE ZOOM ON HOVER */
+.bad .pic:hover {
+    transform: scale(1.05);
+}
+
+
+
+    </style>
+</head>
+<body>
+    
+<div class="box">
+    <h1>Resistance Operatives </h1>
+    <p class="pox">  A group of survivors and underground fighters dedicated to exposing
+     Umbrella Corporation’s secrets 
+        and stopping their bioweapons from spreading across the world.</p>
+
+        <div class="ops">
+            <ol>
+                <li><p class="op-name">Leon kennedy </p> <img src="https://i.pinimg.com/1200x/08/1a/a2/081aa214ffbd873b2d0ce19efe6aaee2.jpg" alt="leon">
+                <p>A rookie police officer who arrived in Raccoon City on the night of the outbreak. <br>
+                     After surviving the horror, <br>
+                     he became a U.S. government agent specializing in  <br>
+                      anti-bioterror operations. Known for his calm attitude,<br>
+                      sharp instincts, and taking down multiple Umbrella-linked threats.</p></li>
+
+                <li><p class="op-name">Chris Redfield</p><img src="https://i.pinimg.com/1200x/4d/44/61/4d44615073b64558aa2cad63690ebae3.jpg" alt="chris"><p>
+                    One of the founding members of S.T.A.R.S. and later a co-founder of the BSAA. <br>
+                     Chris has been battling Umbrella’s bioweapons <br>
+                      from the very beginning, surviving the Mansion Incident <br>
+                      and hunting down bio-weapon suppliers across the world. <br>
+                     Strong, disciplined, and dedicated to stopping future outbreaks.
+
+                </p></li>
+                <li><p class="op-name">Claire Redfield</p><img src="https://i.pinimg.com/1200x/c1/fe/45/c1fe454ba80781f1c5647078f92763df.jpg" alt="claire"><p>
+                    A member of the humanitarian group TerraSave. Claire originally came <br>
+                     to Raccoon City searching for her brother <br>
+                     Chris and became deeply involved in uncovering Umbrella’s crimes. <br>
+                     She continues to protect civilians and expose companies involved in bioterrorism.
+
+                </p></li>
+                <li><p class="op-name" >Jill Valentine</p><img src="https://i.pinimg.com/736x/85/4b/67/854b676a00f3195ed3f3afae6839ccf3.jpg" alt="jill"><p>
+                    One of the most skilled S.T.A.R.S. operatives. She survived  <br>
+                     Mansion Incident and later the Nemesis pursuit in Raccoon City. <br>
+                     Jill is a founding member of the BSAA and plays a critical <br>
+                     role in hunting down former Umbrella scientists and destroying bioweapons.
+
+                </p></li>
+                <li><p class="op-name" >Barry Burton</p><img src="https://i.pinimg.com/736x/b4/f7/00/b4f700c87dbfe611194ed66040d5ee29.jpg" alt="Barry"><p>
+                    A veteran S.T.A.R.S. member and weapons expert. Barry helped Jill <br>
+                     escape the Mansion during the first outbreak and later <br>
+                    assisted in missions exposing Umbrella’s experiments. <br>
+                     Known for his loyalty, experience, and calm leadership.
+
+                </p></li>
+                <li><p class="op-name" >Carlos Oliveira</p><img src="https://i.pinimg.com/1200x/ce/39/52/ce3952db6670a8f6bc5aa81686e06b09.jpg" alt="Carlos"><p>
+                    Former UBCS mercenary contracted by Umbrella during the Raccoon City crisis. <br>
+                     After learning Umbrella betrayed its own soldiers, <br>
+                     he switched sides and helped Jill survive. <br>
+                     Carlos later worked with organizations dedicated to fighting bioterrorism.
+
+                </p></li>
+            </ol>
+        </div>
+   
+   <div class="fall">
+<h1>The Fall of Umbrella</h1>
+ <h2 class="htwo"> 1998 – Mansion Incident</h2>
+ <p>The first known encounter with Umbrella’s bio-weapons. <br>
+     S.T.A.R.S. teams uncover illegal genetic experiments.
+     Chris, Jill, Barry, and Rebecca barely escape alive.</p>
+
+     <h2 class="htwo">1998 – Raccoon City Outbreak</h2>
+     <p>Leon, Claire, Carlos, and Jill fight to survive as the T-Virus consumes the city. <br>
+         The U.S. government destroys Raccoon City to contain the infection.</p>
+
+<h2 class="htwo">2003 – Umbrella Officially Collapses</h2>
+<p>After countless lawsuits, evidence leaks, and global investigations, <br>
+     Umbrella Corporation is dissolved… but its weapons live on.</p>
+   </div> 
+
+<div class="virus-card"><h1>Types of Viruses & Mutations (Virus Section Upgrade)</h1></div>
+<h2 class="virus-name">T-Virus</h2>
+<p>Created for bio-weapons. Causes necrosis, mutation, and violent aggression.</p>
+<h2 class="virus-name">G-Virus</h2>
+<p>Mutates the host continuously and uncontrollably, turning them into powerful, evolving monsters.</p>
+<h2 class="virus-name">Las Plagas Parasite</h2>
+<p>A mind-control parasite used by the Los Illuminados cult and secretly studied by Umbrella.</p>
+<h2 class="virus-name">T-Abyss Virus</h2>
+<p>Engineered for underwater B.O.W.s. Highly infectious through water sources.</p>
+<h2 class="virus-name">C-Virus</h2>
+<p>Used by Neo-Umbrella. Creates dangerous monsters like J’avo.</p>
+
+
+<div class="bio-weapons">
+    <h1>Major Bio-Weapons (B.O.W File Section)</h1>
+
+    <div class="bow-card">
+        <p class="x">Nemesis-T Type</p>
+        <img src="https://i.pinimg.com/736x/a6/c8/1c/a6c81c8573518ac0b89782f2d8ef0bbe.jpg" alt="Nemes">
+        <p>Pursues S.T.A.R.S. members relentlessly.</p>
+    </div>
+
+    <div class="bow-card">
+        <p class="x">Mr. X / Tyrants</p>
+        <img src="https://i.pinimg.com/736x/eb/49/cb/eb49cb6d1463f62e6a6e9822e7476156.jpg" alt="x">
+        <p>Superhuman, unstoppable Umbrella super soldiers.</p>
+    </div>
+
+    <div class="bow-card">
+        <p class="x">Lickers</p>
+        <img src="https://i.pinimg.com/736x/f9/f2/53/f9f25309b253dcec9ff8d696128a58d1.jpg" alt="Lickers">
+        <p>Blind, but extremely fast and deadly mutants.</p>
+    </div>
+
+    <div class="bow-card">
+        <p class="x">Regenerators</p>
+        <img src="https://i.pinimg.com/736x/78/dd/d1/78ddd14df5c20e10c166a9f511349050.jpg" alt="reg">
+        <p>Monsters that instantly heal injuries.</p>
+    </div>
+
+    <div class="bow-card">
+        <p class="x">Hunters</p>
+        <img src="https://i.pinimg.com/736x/4b/1d/e1/4b1de18720c98ea75be27bd9d5a509bd.jpg" alt="Hunters">
+        <p>Reptile-like killing machines.</p>
+    </div>
+</div>
+
+<div class="facilites">
+    <h1>Umbrella Facilities (Locations Section)</h1>
+    <h2 class="umb">Arklay Laboratory</h2>
+    <p class="umb-1">Origin of the T-Virus.</p>
+
+    <h2 class="umb">Umbrella Training Facility</h2>
+    <p class="umb-1">Where Wesker and Birkin trained.</p>
+
+    <h2 class="umb">Raccoon City Hospital</h2>
+    <p class="umb-1">Secret G-Virus research underground.</p>
+
+    <h2 class="umb">Kijuju & Lanshiang Lab</h2>
+    <p class="umb-1">C-Virus development sites.</p>
+</div>
+
+<div class="bad">
+    <h1>Umbrella’s Inner Circle (The Bad Guys Section)</h1>
+  <div class="bad-card">  <h2 class="villians">Albert Wesker </h2>
+    <img src="https://i.pinimg.com/originals/18/74/7b/18747b4c4bd564295af45fd8030457ce.png" alt="w" class="pic">
+    <p class="villone">Superhuman, manipulative, and obsessed with evolution.</p></div>
+
+   <div class="bad-card">
+    <h2 class="villians">William Birkin</h2>
+    <img src="https://i.pinimg.com/736x/f7/ce/be/f7cebe0f6c1f03cd6df9b73897835741.jpg" alt="e" class="pic" >
+    <p class="villone">Creator of the G-Virus.</p>
+   </div> 
+
+    <div class="bad-card"><h2 class="villians">Ozwell E. Spencer</h2>
+        <img src="https://i.pinimg.com/736x/b8/5c/69/b85c697dceb2549417d1ab6923af43dd.jpg" alt="s" class="pic" >
+        <p class="villone">Founder of Umbrella.</p></div>
+
+        <div class="bad-card">
+            <h2 class="villians">Alex Wesker</h2>
+                <img src="https://i.pinimg.com/1200x/72/6a/d6/726ad654e128f9e25e2daecc37be53fd.jpg" alt="z" class="pic">
+                <p class="villone">Researcher behind mind-transfer experiments.</p>
+            </div></div>
+
+
+
+
+
+</div>
+
+</body>
+</html>
